@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden-Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Tailwind CSS cdn link-->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"> -->
+</head>
+
+<body>
+    <!--Responsive Navigation Bar-->
+    <nav class="bg-green-900 p-7 flex justify-between items-center shadow-2xl sticky top-0 z-50">
+        <!--Title-->
+        <div class="flex items-center gap-5">
+            <!-- <img src="./images/greendenlogo.jpeg " alt="" class="w-15 rounded-2xl"> -->
+            <h1 class="text-5xl text-neutral-100 cursor-pointer">
+                <span class="text-green-300 ">Green</span>den
+            </h1>
+        </div>
+
+        <!--Menu icon-->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="md:hidden size-10 text-emerald-300">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+        <!--Menu list-->
+        <ul class=" text-green-950 hidden md:flex gap-5">
+            <li><a href="index.html" class="text-green-950 bg-green-300 px-5 py-2 rounded-2xl font-bold text-xl">Home</a></li>
+            <li><a href="products.html"
+                    class=" text-green-300 hover:bg-zinc-950 px-5 py-2 rounded-2xl font-bold text-xl">Products</a></li>
+            <li><a href="contacts.html"
+                    class="text-green-300  hover:bg-zinc-950 px-5 py-2 rounded-2xl font-bold text-xl">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!--Header section-->
+    <section class="bg-green-800 p-5 flex justify-center text-center gap-20 md:p-10">
+        <div class="w-250">
+            <p
+                class="border-green-300 border-2 p-2 text-green-300 uppercase rounded-3xl inline-block bg-emerald-700 mt-10">
+                100% Natural & Organic</p>
+            <h1 class="text-3xl md:text-5xl text-white font-bold mt-10">Bring <span class="text-green-300">Nature</span>
+                Into Your
+                Space</h1>
+            <p class="text-green-300 text-xl mt-5 max-w-xl mx-auto">Discover a curated collection of beautiful indoor
+                plants, rare
+                succulents, and everything you need to build your perfect green sanctuary at home.</p>
+            <div class="mt-10">
+                <button
+                    class=" p-4 text-2xl  rounded-2xl bg-green-300 text-black  hover:bg-black hover:text-green-300">🛒
+                    Shop Plants</button>
+                <button class="p-4 text-2xl rounded-2xl bg-green-300 text-black hover:bg-black hover:text-green-300">📞
+                    Contact Us</button>
+            </div>
+            <div class="mt-10 text-white">
+                <ul class="flex justify-center gap-10">
+                    <li>
+                        <span class="text-3xl font-bold">500+</span> Plant Varieties
+                    </li>
+                    <li>
+                        <span class="text-3xl font-bold">12K+</span> Happy Customers
+                    </li>
+                    <li>
+                        <span class="text-3xl font-bold">98%</span> Satisfaction
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="hidden md:block items-center">
+            <div
+                class=" rounded-xl bg-white overflow-hidden transform hover:-translate-y-2 transition-all duration-200">
+                <img src="./images/Home.png" alt="Home page plant " class="w-100  ">
+                <h1 class="text-xl font-semibold m-2">Money Plant Golden</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹199 <s class="text-black font-normal"> ₹299</s></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!--Choose Us Section-->
+    <section class="text-center bg-gray-200 p-4">
+        <p class="text-green-900 uppercase font-semibold pt-10">Why Choose Us</p>
+        <h2 class="mt-5 text-5xl text-green-900">Everything Your Plants Need</h2>
+        <p class="text-green-900 mt-4 mx-w-2xl mx-auto mb-5">From rare tropical species to easy-care succulents, we're
+            your complete green companion.</p>
+        <!--cards-->
+        <div class="md:flex gap-10 pb-10  justify-center m-20">
+            <div class="bg-white w-100 p-5  rounded-2xl hover:-translate-y-2 transition-all duration-300 mb-10  ">
+                <p class="text-xl font-bold p-5">🌱 Premium Quality</p>
+                <p class="text-gray-400">All plants are handpicked by expert horticulturists and carefully packaged to
+                    reach you in perfect
+                    condition.</p>
+            </div>
+            <div class="bg-white w-100 p-5 rounded-2xl hover:-translate-y-2 transition-all duration-300 mb-10">
+                <p class="text-xl font-bold p-5">🚛 Fast Delivery</p>
+                <p class="text-gray-400">We deliver across India within 3–5 business days with eco-friendly packaging
+                    that protects your plants.</p>
+            </div>
+            <div class="bg-white w-100 p-5 rounded-2xl hover:-translate-y-2 transition-all duration-300 mb-10">
+                <p class="text-xl font-bold p-5">👩‍🌾 Care Guidance</p>
+                <p class="text-gray-400">Each plant comes with a detailed care guide. Our experts are always available
+                    to help your plants thrive.</p>
+            </div>
+            <div class="bg-white w-100 p-5 rounded-2xl hover:-translate-y-2 transition-all duration-300 mb-10">
+                <p class="text-xl font-bold p-5">🔁 Easy Returns</p>
+                <p class="text-gray-400">Not happy? We offer a 7-day hassle-free return or replacement policy. Your
+                    green happiness is guaranteed.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Best Seller-->
+    <section class="p-4 text-center">
+
+        <h1 class="text-3xl   text-green-900 font-bold mt-10 uppercase">Best Sellers</h1>
+
+        <div class="grid grid-cols-2 md:grid-cols-4">
+            <!--image 1-->
+            <div class=" rounded-xl bg-white   mt-5 gap-5">
+                <img src="./images/best (1).png" alt="Home page plant "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200   ">
+                <h1 class="text-xl font-semibold m-2">Lucky Bamboo Plant</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹79 <s class="text-black font-normal"> ₹99</s></p>
+            </div>
+            <!--image 2-->
+            <div class=" rounded-xl bg-white  mt-5 gap-5 ">
+                <img src="./images/best (2).png" alt="Home page plant "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200 ">
+                <h1 class="text-xl font-semibold m-2">Dendrobium Orchid Plant</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹199 <s class="text-black font-normal"> ₹249</s></p>
+            </div>
+            <!--image 3-->
+            <div class=" rounded-xl bg-white  mt-5 gap-5">
+                <img src="./images/best (3).png" alt="Home page plant "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  ">
+                <h1 class="text-xl font-semibold m-2">Betel Paan Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹89 <s class="text-black font-normal"> ₹119</s></p>
+            </div>
+            <!--image 4-->
+            <div class=" rounded-xl bg-white  mt-5 gap-5">
+                <img src="./images/best (4).png" alt="Home page plant "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  ">
+                <h1 class="text-xl font-semibold m-2">Anthurium Red Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹119 <s class="text-black font-normal"> ₹209</s></p>
+            </div>
+        </div>
+
+    </section>
+
+    <!--Customer Reviews-->
+    <section>
+        <h1 class="text-3xl   text-green-900 font-bold mt-10 uppercase text-center mb-5">Customer Reviews</h1>
+        <div class="flex gap-5 justify-center text-white p-5">
+            <div class="bg-emerald-950 p-5 container">
+                <p class="font-bold text-emerald-300">Priya R</p>
+                <p>⭐️⭐️⭐️⭐️⭐️</p>
+                <p class="italic pb-4">"My Lucky Bamboo arrived so healthy and well-packed. It's been three months and
+                    it's still thriving on my work desk. The care guide was a big help!"</p>
+                <hr>
+                <p>Purchased:<span class=" text-emerald-300"> Lucky Bamboo Plant</span>
+                </p>
+            </div>
+            <div class="bg-emerald-950 p-5 container">
+                <p class="font-bold text-emerald-300">Arjun K</p>
+                <p>⭐️⭐️⭐️⭐️</p>
+                <p class="italic pb-4">"Ordered the Dendrobium Orchid as a gift for my mom — she absolutely loved it!
+                    Beautiful blooms, safe packaging, and delivery was faster than expected."</p>
+                <hr>
+                <p>Purchased:<span class=" text-emerald-300"> Dendrobium Orchid Plant</span>
+                </p>
+            </div>
+            <div class="bg-emerald-950 p-5 container">
+                <p class="font-bold text-emerald-300">Sneha M</p>
+                <p>⭐️⭐️⭐️⭐️⭐️</p>
+                <p class="italic pb-4">"The Anthurium Red plant is gorgeous and such great value for money. Would've
+                    given 5 stars but one leaf had a small mark. Customer support helped me out right away!"</p>
+                <hr>
+                <p>Purchased: <span class=" text-emerald-300">Anthurium Red Plant Sapling</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!--News Letter-->
+    <section class="text-center">
+        <h1 class="text-3xl   text-green-900 font-bold mt-10 uppercase ">Join Our News Letter</h1>
+        <p class="text-green-800 text-xl ">Signup for our email newspaper to get exclusive discounts,updates, and more
+        </p>
+        <input type="email" class="border border-black m-2 p-2 w-150 mt-10" placeholder="Enter your email"><br>
+        <button class=" p-4 text-2xl  rounded-2xl bg-green-300 text-black  hover:bg-black hover:text-green-300 mb-5">
+            Subscribe</button>
+    </section>
+    <!--Footer Section-->
+    <footer class="bg-green-900 text-center pt-10">
+        <h2 class="text-white text-4xl  max-w-4xl mx-auto italic">"Greenden transformed my apartment into a living,
+            breathing jungle. The quality is exceptional and the team is incredibly helpful!"</h2>
+        <p class="mt-10 text-xl font-semibold text-emerald-300">— Priya Sharma, Mumbai</p>
+        <p class="mt-20 text-white font-medium">© 2025 Greenden · Built with 💚 and Tailwind CSS</p>
+        <p class="mt-3 text-emerald-600 font-medium pb-10">A Responsive Multi-page Web Project</p>
+    </footer>
+
+</body>
+
+</html>

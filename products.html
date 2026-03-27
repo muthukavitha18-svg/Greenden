@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greenden-Products</title>
+    <!--Tailwind CSS cdn link-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Tailwind CSS cdn link-->
+    <!-- <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"> -->
+</head>
+
+<body>
+    <!--Responsive Navigation Bar-->
+    <nav class="bg-green-900 p-7 flex justify-between items-center shadow-2xl sticky top-0 z-50 ">
+        <!--Title-->
+        <div class="flex items-center gap-5">
+            <!-- <img src="./images/greendenlogo.jpeg" alt="" class="w-14 rounded-2xl"> -->
+            <h1 class="text-5xl text-white cursor-pointer">
+                <span class="text-green-300 ">Green</span>den
+            </h1>
+        </div>
+
+        <!--Menu icon-->
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            class="size-10 md:hidden text-emerald-300">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5 "
+                 />
+        </svg>
+
+
+        <!--Menu list-->
+        <ul class=" text-green-950 hidden md:flex gap-5">
+            <li><a href="index.html" class="text-green-300 hover:bg-black px-5 py-2 rounded-2xl font-bold text-xl">Home</a></li>
+            <li><a href="products.html" class=" text-green-950  bg-green-300 px-5 py-2 rounded-2xl font-bold text-xl">Products</a>
+            </li>
+            <li><a href="contacts.html" class="text-green-300 hover:bg-black px-5 py-2 rounded-2xl font-bold text-xl">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!--Header section-->
+    <section class="bg-green-800 p-5 flex flex-col justify-center text-center gap-5 md:p-10">
+        <h1 class="text-3xl md:text-5xl text-white font-bold mt-10">Our Green Collection </h1>
+        <p class="text-green-300 text-xl">Explore 500+ hand-curated plants for every space, budget, and skill level.</p>
+        <input type="text" class="border-2 rounded-xl border-black p-2 mt-5 w-full max-w-md mx-auto text-white focus:outline-none"
+            placeholder="Search for plants...">
+    </section>
+    <!--Gallery section-->
+    <section class=" bg-gray-200 p-5 text-center">
+        <div class="grid grid-cols-2 md:grid-cols-4 justify-center gap-5 ">
+            <!--image 1-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5 ">
+                <img src="./images/g (1).png" alt="Monstera Peru Plant Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200 rounded-xl   ">
+                <h1 class="text-xl font-semibold m-2">Monstera Peru Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹149 <s class="text-black font-normal"> ₹189</s></p>
+            </div>
+            <!--image 2-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (2).png" alt="Ixora Plant Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  rounded-xl ">
+                <h1 class="text-xl font-semibold m-2">Ixora Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹169 <s class="text-black font-normal"> ₹199</s></p>
+            </div>
+            <!--image 3-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (3).png" alt="String of Bananas Plant Sapling  "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200 rounded-xl  ">
+                <h1 class="text-xl font-semibold m-2">String of Bananas Plant Sapling </h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹179 <s class="text-black font-normal"> ₹299</s></p>
+            </div>
+            <!--image 4-->
+            <div class=" rounded-xl bg-white  p-5 mt-5 gap-5">
+                <img src="./images/g (4).png" alt="Arabian Jasmine Plant Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200 rounded-xl  ">
+                <h1 class="text-xl font-semibold m-2">Arabian Jasmine Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹239 <s class="text-black font-normal"> ₹499</s></p>
+            </div>
+            <!--image 5-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (5).png" alt="Azalea Flower Plant Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200 rounded-xl  ">
+                <h1 class="text-xl font-semibold m-2">Azalea Flower Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹169 <s class="text-black font-normal"> ₹299</s></p>
+            </div>
+            <!--image 6-->
+            <div class=" rounded-xl bg-white  p-5 mt-5 gap-5">
+                <img src="./images/g (6).png" alt="Croton Codiaeum Variegatum "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  rounded-xl ">
+                <h1 class="text-xl font-semibold m-2">Croton Codiaeum Variegatum</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹123 <s class="text-black font-normal"> ₹200</s></p>
+            </div>
+            <!--image 7-->
+            <div class=" rounded-xl bg-white  p-5 mt-5 gap-5">
+                <img src="./images/g (7).png" alt="Sedum Firestorm Golden Succulent "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  rounded-xl ">
+                <h1 class="text-xl font-semibold m-2">Sedum Firestorm Golden Succulent</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹189 <s class="text-black font-normal"> ₹199</s></p>
+            </div>
+            <!--image 8-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (8).png" alt="Aglaonema Lipstick Plant Sapling"
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  rounded-xl ">
+                <h1 class="text-xl font-semibold m-2">Aglaonema Lipstick Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹119 <s class="text-black font-normal"> ₹299</s></p>
+            </div>
+            <!--image 9-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (9).png" alt="Areca Palm Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200  rounded-xl ">
+                <h1 class="text-xl font-semibold m-2">Areca Palm Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹79 <s class="text-black font-normal"> ₹99</s></p>
+            </div>
+            <!--image 10-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (10).png" alt="Zebra Haworthia Plant "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200 rounded-xl  ">
+                <h1 class="text-xl font-semibold m-2">Zebra Haworthia Plant</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹129 <s class="text-black font-normal"> ₹150</s></p>
+            </div>
+            <!--image 11-->
+            <div class=" rounded-xl bg-white p-5  mt-5 gap-5">
+                <img src="./images/g (11).png" alt="Song of Jamaica Plant Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200   ">
+                <h1 class="text-xl font-semibold m-2">Song of Jamaica Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹79 <s class="text-black font-normal"> ₹99</s></p>
+            </div>
+            <!--image 12-->
+            <div class=" rounded-xl bg-white  p-5 mt-5 gap-5">
+                <img src="./images/g (12).png" alt="Philodendron Burle Marx Plant Sapling "
+                    class=" inline  hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-200   ">
+                <h1 class="text-xl font-semibold m-2">Philodendron Burle Marx Plant Sapling</h1>
+                <p class="mb-2 text-emerald-700 font-bold">₹89 <s class="text-black font-normal"> ₹99</s></p>
+            </div>
+        </div>
+    </section>
+    <!--Footer Section-->
+    <footer class="bg-green-900 text-center pt-5">
+        <p class="mt-10 text-white font-medium">© 2025 Greenden · Built with 💚 and Tailwind CSS</p>
+        <p class="mt-3 text-emerald-600 font-medium pb-10">A Responsive Multi-page Web Project</p>
+    </footer>
+</body>
+
+</html>
